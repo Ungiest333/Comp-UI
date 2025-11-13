@@ -1,0 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden ;
+ background: var(--primary-color);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+html{
+  overflow-x: hidden;
+}
+
+:root{
+  --primary-color: #000105;
+  --secondary-color: #180f35;
+  --tertiary-color: #0f1011;
+}
+.sp-text{
+background: linear-gradient(to right, #476adf, #db2777);background-clip: text;
+-webkit-background-clip: text;
+color: transparent;
+}
+.icon{
+  padding: 15px;
+  font-size: 20px;
+  border: 1px solid #16018b;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #120f20;
+}
+
+.spp-text{
+  background: linear-gradient(to right, #8fa5ed, #ae2160);background-clip: text;
+-webkit-background-clip: text;
+color: transparent;
+
+} 
+.monaco-editor {
+  border-radius: 12px;
+  overflow: hidden;
+}
